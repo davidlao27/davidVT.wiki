@@ -1,1 +1,2 @@
-Welcome to the davidVT wiki!
+Welcome!
+You can begin by choosing anything on the right.
