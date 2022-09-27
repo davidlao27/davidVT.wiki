@@ -20,7 +20,7 @@ Required volume for the character to look like its talking (see how loud you're 
 Required volume for the character to look like its SCREAMING (see how loud you're talking on the label below that says "right now:" and a number)
 
 ## Right Now (Indicator)
-Indicates the volume level of your microphone's input.
+Indicates the volume level of your microphone's input. **Known to act differently than before since version 4.2.0**
 
 ## URLs
 Image URLs of any type (PNG, JPG, GIF or whatever else your browser should technically support) used by davidVT.<br>
