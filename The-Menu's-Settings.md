@@ -5,7 +5,7 @@ Enables speech-recognition based "Jarvis" module. Once enabled, say "hey david" 
 Subtitles, although being experimental, first listen to your voice then display what you have just said. For realtime subtitles, there's currently no setting for such, but it could be modified to adapt realtime, at exchange of speech recognition output quality.
 
 ## Bob on talk
-Self explanatory. Make the character "bob" or move up a bit each time you talk over the minimum volume.
+Self explanatory. Make the character "bob" or move up a bit each time you talk over the minimum volume. **As of 4.3.0 bobbing is now smooth. (It used to snap the character's position)**
 
 ## Lightsource Effect
 Used when having background images, this makes your character's brightness the average brightness of your background image.
