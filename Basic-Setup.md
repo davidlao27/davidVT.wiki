@@ -11,7 +11,7 @@ At this point you should have reached the most important part of the software: t
 
 As of the latest update of the Wiki: this is the menu:
 <br>
-![image](https://user-images.githubusercontent.com/61684228/193407577-c66b7f31-a071-4187-83ca-6c97ed936af8.png)
+![image](https://user-images.githubusercontent.com/61684228/193407785-0771e7b5-c1d1-40c5-a620-0f6e50eafdea.png)
 <br><br>
 The most you want to touch right now is Volume. Go ahead and speak to your microphone and you'll see that there's some text changing below the volume settings textboxes. It should say something like "right now: 10". The top textbox means "minimum speak level" and the bottom textbox indicates "at what level am i screaming"
 <br>
